@@ -2,7 +2,10 @@
 
 ## 1. 데이터 수집
 
+KRX 로그인을 지원하는 pykrx(1.2.x)는 **Python 3.10 이상**이 필요합니다. macOS 기본 Python 3.9에 설치하면 로그인 기능이 없는 옛 버전(1.0.x)이 깔리므로 가상환경을 씁니다.
+
 ```bash
+/opt/homebrew/bin/python3.12 -m venv .venv && source .venv/bin/activate
 pip install requests pykrx
 python scripts/collect.py                  # 두 시장, 직전(또는 오늘 마감) 거래일
 python scripts/collect.py --market kosdaq  # 한 시장만
